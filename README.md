@@ -120,18 +120,6 @@ Ensure the EC2 Security Group allows:
 
 ---
 
-## 📌 Author
-
-**Yogesh Footwear Company**
-
----
-
-## 🧠 Interview Tip
-
-> Apache is a web server used to host static websites, while EC2 provides scalable virtual servers in AWS.
-
----
-
 Apache Server Configuration
 <img width="557" height="295" alt="image" src="https://github.com/user-attachments/assets/c744f865-42be-4719-ba33-d3fd00553b33" />
 
